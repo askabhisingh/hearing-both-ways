@@ -10,7 +10,7 @@ compression, applied the same way to both versions. I wrote my notes before seei
 |---|---|---|---|---|
 | 1 | Heavy noise | B | Can't tell | Noise like rain behind the voice, but I could make out the words. Maybe a gap between words in B, but I wasn't sure. |
 | 2 | MP3 | A | Can't tell | Clear voice, no background. Basically no difference. |
-| 3 | None | A | Can't tell | Sounded a bit AI-generated to me, because of the pauses between words. Same in both. |
+| 3 | None | A | Can't tell | Slight pauses between words, the same in both. |
 | 4 | Light noise | B | Can't tell | Small background noise, the same in both. |
 | 5 | None | A | Can't tell | Like someone giving a lecture into a microphone. Very clear. |
 | 6 | None | A | Can't tell | A storytelling voice. I replayed it several times and it felt the same. |
