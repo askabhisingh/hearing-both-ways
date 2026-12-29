@@ -1,0 +1,28 @@
+bimamba 0 4500 2e-3 long
+bimamba 0 1500
+bimamba 1 1500
+bimamba 2 1500
+mamba 0 4500 2e-3 long
+mamba 0 1500
+mamba 1 1500
+mamba 2 1500
+bimamba 0 1500 5e-4 lr5e-4
+bimamba 0 1500 5e-3 lr5e-3
+mamba 0 1500 5e-4 lr5e-4
+mamba 0 1500 5e-3 lr5e-3
+bilstm 0 4500 2e-3 long
+lstm 0 4500 2e-3 long
+tcn 0 4500 2e-3 long
+bilstm 0 1500
+bilstm 1 1500
+bilstm 2 1500
+bilstm 0 1500 5e-4 lr5e-4
+bilstm 0 1500 5e-3 lr5e-3
+lstm 0 1500 5e-4 lr5e-4
+lstm 0 1500 5e-3 lr5e-3
+lstm 0 1500
+lstm 1 1500
+lstm 2 1500
+tcn 0 1500
+tcn 1 1500
+tcn 2 1500

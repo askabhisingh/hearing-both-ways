@@ -1,0 +1,7 @@
+torch==2.16.0
+audioseal==0.2.2
+numpy==2.6.0
+soundfile==0.14.0
+pyarrow==27.0.0
+matplotlib==3.11.2
+transformers==5.27.1  # only for test_ssm.py
