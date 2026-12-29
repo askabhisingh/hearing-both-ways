@@ -1,0 +1,28 @@
+bimamba  seed 2  core 33.3k train 395s loss 0.039 IoU@10s 0.991 0.961 0.903 0.954 0.791 0.822 0.948 0.976
+bimamba  seed 1  core 33.3k train 400s loss 0.043 IoU@10s 0.991 0.963 0.904 0.952 0.769 0.832 0.951 0.977
+bimamba  seed 0  core 33.3k train 410s loss 0.035 IoU@10s 0.990 0.961 0.908 0.953 0.786 0.805 0.947 0.977
+mamba    seed 0  core 33.1k train 401s loss 0.106 IoU@10s 0.978 0.909 0.806 0.903 0.671 0.679 0.921 0.948
+mamba    seed 1  core 33.1k train 416s loss 0.111 IoU@10s 0.981 0.908 0.813 0.902 0.704 0.700 0.922 0.952
+bimamba  seed 0 long core 33.3k train 1088s loss 0.025 IoU@10s 0.991 0.963 0.901 0.958 0.754 0.808 0.947 0.977
+mamba    seed 2  core 33.1k train 328s loss 0.118 IoU@10s 0.979 0.911 0.808 0.907 0.678 0.672 0.918 0.949
+bimamba  seed 0 lr5e-4 core 33.3k train 412s loss 0.045 IoU@10s 0.989 0.956 0.898 0.948 0.811 0.794 0.944 0.972
+bimamba  seed 0 lr5e-3 core 33.3k train 398s loss 0.034 IoU@10s 0.989 0.960 0.908 0.954 0.771 0.817 0.947 0.975
+mamba    seed 0 long core 33.1k train 1112s loss 0.079 IoU@10s 0.984 0.901 0.781 0.900 0.655 0.675 0.906 0.950
+mamba    seed 0 lr5e-4 core 33.1k train 366s loss 0.117 IoU@10s 0.977 0.899 0.795 0.894 0.688 0.656 0.917 0.946
+bilstm   seed 0 long core 34.2k train 129s loss 0.022 IoU@10s 0.993 0.967 0.911 0.961 0.796 0.797 0.951 0.980
+lstm     seed 0 long core 34.3k train 108s loss 0.089 IoU@10s 0.981 0.917 0.829 0.913 0.710 0.699 0.915 0.957
+mamba    seed 0 lr5e-3 core 33.1k train 305s loss 0.102 IoU@10s 0.979 0.911 0.813 0.905 0.688 0.701 0.918 0.950
+bilstm   seed 1  core 34.2k train 42s loss 0.038 IoU@10s 0.991 0.962 0.916 0.960 0.831 0.813 0.957 0.978
+bilstm   seed 0  core 34.2k train 51s loss 0.030 IoU@10s 0.990 0.961 0.914 0.961 0.867 0.817 0.949 0.976
+bilstm   seed 2  core 34.2k train 46s loss 0.033 IoU@10s 0.991 0.964 0.912 0.959 0.840 0.794 0.947 0.979
+bilstm   seed 0 lr5e-4 core 34.2k train 43s loss 0.033 IoU@10s 0.990 0.960 0.900 0.957 0.836 0.803 0.955 0.972
+bilstm   seed 0 lr5e-3 core 34.2k train 49s loss 0.029 IoU@10s 0.990 0.964 0.915 0.962 0.854 0.796 0.951 0.978
+lstm     seed 0 lr5e-4 core 34.3k train 40s loss 0.109 IoU@10s 0.976 0.911 0.820 0.910 0.729 0.697 0.925 0.952
+lstm     seed 0 lr5e-3 core 34.3k train 37s loss 0.101 IoU@10s 0.979 0.915 0.832 0.913 0.709 0.714 0.915 0.951
+lstm     seed 0  core 34.3k train 40s loss 0.104 IoU@10s 0.979 0.917 0.821 0.913 0.728 0.721 0.920 0.951
+lstm     seed 1  core 34.3k train 37s loss 0.109 IoU@10s 0.979 0.919 0.828 0.913 0.758 0.724 0.924 0.955
+lstm     seed 2  core 34.3k train 37s loss 0.118 IoU@10s 0.979 0.914 0.823 0.914 0.736 0.701 0.921 0.954
+tcn      seed 0 long core 35.8k train 252s loss 0.030 IoU@10s 0.992 0.964 0.906 0.962 0.785 0.811 0.962 0.980
+tcn      seed 0  core 35.8k train 77s loss 0.040 IoU@10s 0.988 0.954 0.888 0.954 0.785 0.765 0.962 0.973
+tcn      seed 1  core 35.8k train 76s loss 0.048 IoU@10s 0.989 0.957 0.888 0.954 0.753 0.784 0.957 0.975
+tcn      seed 2  core 35.8k train 75s loss 0.046 IoU@10s 0.990 0.957 0.890 0.954 0.770 0.784 0.961 0.976
